@@ -1,0 +1,85 @@
+@media (max-width:768px) {
+ 
+.typing{
+     font-size: 30px;
+     font-weight: 200;
+}
+
+.about-img{
+             justify-content: center;
+            img{
+               width: 100%;
+
+            }
+       
+            .editing{
+                  justify-content: center;
+            }
+       
+}
+.my-about{
+        
+        width: 525px;
+        font-size: 15px;
+        color: #748182;
+
+}
+
+.myp-clint{
+
+               width: 100%;
+
+}
+.img-client{
+
+      width: 75%;
+
+}
+
+}
+
+@media (max-width:468px) {
+ 
+
+
+.my-about{
+        
+        width: 400px;
+        font-size: 15px;
+        color: #748182;
+
+}
+.my-about{
+        
+        width: 100%;
+        font-size: 15px;
+        color: #748182;
+
+}
+
+
+
+
+.about-img{
+                      justify-content: center;
+
+           img{
+             width: 100%;
+           }
+            .editing{
+                  justify-content: center;
+            }
+
+}
+.myp-clint{
+
+              width: 100%;
+
+}
+.img-client{
+
+      width: 100%;
+
+}
+
+}
